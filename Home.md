@@ -1,1 +1,3 @@
 Welcome to the ProjectIndiana wiki!
+
+Next planned project after some rest time from my earlier project "DOG DASH". This time around I want to learn about RTS- elements in game such as Fire Emblem, Advance war and many more strategy-oriented. Im trying to find a recruit that are compatiable to my goal. The neccessary requirement that the person must know some basic programming skills with experience with solving problem. I mostly use C# with the help of the Unity Engine. I will much deeper into the transition and the target audience so my app can make some profit. The development time will be much shorter and at the same time effective use of time. Framework from the assets store have helped me to speed it up the proccessing work. 
