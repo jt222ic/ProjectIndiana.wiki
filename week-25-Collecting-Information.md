@@ -1,0 +1,1 @@
+This week I had to obtain more information around RTS-elements, I found a good competent source code,it behaves like i wish my app would do, but because of lack of understanding each function, bugs can arise on the part I am not fully prepared. The project miss of documentation around flowchart and individual representation of each classes.
