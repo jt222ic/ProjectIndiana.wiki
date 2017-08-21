@@ -1,0 +1,1 @@
+Game designing is an important task to make this game playable, core element, is that unit has alternative path to go around and with special condition you can unlock new path. With the inclusion of inventory system,you are now suppose to be able to further advance through pathhole without effort, but it does come with risk. You cannot re-use same item as you go in the game.  
