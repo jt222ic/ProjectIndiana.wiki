@@ -4,14 +4,14 @@ I have been quite busy with the development of the game I manage to face a dead 
 What did i draw:
 
 * ANUBIS STATUE,
-*EGYPTIAN PILLAR
-*MUMMY
-*SPIKES
-*CRACKED WALL 
-*WALL 
-*CONNECTED WALL
-*WATERPOND
-*STAIRCASEDOWN
-*FireCandle
-*SCARAB
-*TREASURE
+* EGYPTIAN PILLAR
+* MUMMY
+* SPIKES
+* CRACKED WALL 
+* WALL 
+* CONNECTED WALL
+* WATERPOND
+* STAIRCASEDOWN
+* FireCandle
+* SCARAB
+* TREASURE
